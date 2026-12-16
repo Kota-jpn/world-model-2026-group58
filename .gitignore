@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML artifacts & data
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+wandb/
+mlruns/
+lightning_logs/
+outputs/
+data/
+datasets/
+checkpoints/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.env
